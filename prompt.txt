@@ -1,0 +1,31 @@
+**Name:** Siri Y Bhat
+**Title:** Computer Science Engineering Student
+
+**College:** REVA University
+**Branch:** CSE
+
+**Short Intro:**
+Siri Y Bhat is a Computer Science Engineering student with an interest in programming, web design, creative tools, and practical technology projects. She is currently learning C, Python, HTML, CSS, and design tools like Canva, while exploring real-world problem solving through student-level projects.
+
+**Skills:**
+C, Python, HTML, CSS, Canva, Communication, Problem Solving, Basic Web Design
+
+**Projects:**
+
+**IoT-Driven Automatic Fish Feeder with Scheduled Feeding Control**
+Designed a smart feeding system concept that helps automate fish feeding at scheduled times. The project focuses on reducing manual effort and improving consistency in pet care using IoT-based control.
+
+**Smart E-Waste Control**
+Worked on a smart solution idea focused on managing electronic waste more responsibly. The project highlights awareness of sustainability, waste segregation, and technology-based environmental problem solving.
+
+**Achievements / Certifications:**
+Currently no certifications added. This section can be updated later with workshops, events, hackathons, or course certificates.
+
+**Contact:**
+Email: [siriybsagar@gmail.com](mailto:siriybsagar@gmail.com)
+
+GitHub: https://github.com/siriybsagar-dot
+Instagram: @siri.why
+
+**Style Preference:**
+ soft aesthetic with interactive hover animations -   create a student portfolio using this details
